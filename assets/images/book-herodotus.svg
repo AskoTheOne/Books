@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="The Histories by Herodotus hardcover book cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2E9"/>
+      <stop offset="100%" stop-color="#EAE3D3"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#B07442"/>
+      <stop offset="50%" stop-color="#9A6234"/>
+      <stop offset="100%" stop-color="#7F4F28"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5E381B"/>
+      <stop offset="55%" stop-color="#8C592F"/>
+      <stop offset="100%" stop-color="#69401F"/>
+    </linearGradient>
+    <filter id="ds" x="-15%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="14" dy="22" stdDeviation="18" flood-color="#1E332B" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="312" cy="705" rx="205" ry="22" fill="#1E332B" opacity="0.1"/>
+  <g filter="url(#ds)" transform="translate(118, 92)">
+    <rect x="336" y="10" width="22" height="590" rx="2" fill="#F2ECE0"/>
+    <line x1="342" y1="12" x2="342" y2="598" stroke="#D5C8AE" stroke-width="1"/>
+    <line x1="348" y1="12" x2="348" y2="598" stroke="#D5C8AE" stroke-width="1"/>
+    <rect x="0" y="0" width="32" height="610" rx="4" fill="url(#spine)"/>
+    <rect x="28" y="0" width="318" height="610" rx="4" fill="url(#cover)"/>
+    <rect x="64" y="42" width="246" height="526" fill="none" stroke="#F8F6F0" stroke-width="1.4" opacity="0.72"/>
+    <rect x="74" y="52" width="226" height="506" fill="none" stroke="#D9C8A5" stroke-width="0.9" opacity="0.55"/>
+    <g transform="translate(187, 380)" fill="none" stroke="#F8F6F0" stroke-width="1.5" opacity="0.86">
+      <circle cx="0" cy="0" r="50"/>
+      <polygon points="0,-42 8,-8 42,0 8,8 0,42 -8,8 -42,0 -8,-8" fill="#D9C8A5" opacity="0.8" stroke="none"/>
+      <circle cx="0" cy="0" r="6" fill="#7F4F28" stroke="#F8F6F0"/>
+    </g>
+    <text x="187" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="4.5" fill="#F8F6F0">HERODOTUS</text>
+    <line x1="142" y1="144" x2="232" y2="144" stroke="#D9C8A5" stroke-width="1.2"/>
+    <text x="187" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" fill="#F8F6F0">THE</text>
+    <text x="187" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" letter-spacing="2" font-weight="600" fill="#F8F6F0">HISTORIES</text>
+    <text x="187" y="514" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3.5" fill="#F8F6F0">c. 440 BCE EDITION</text>
+  </g>
+</svg>

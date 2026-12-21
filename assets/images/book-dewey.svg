@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Democracy and Education by John Dewey hardcover book cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2E9"/>
+      <stop offset="100%" stop-color="#EAE3D3"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#E7DBC2"/>
+      <stop offset="50%" stop-color="#DACBAE"/>
+      <stop offset="100%" stop-color="#CCBA98"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A8662"/>
+      <stop offset="55%" stop-color="#C1AE8B"/>
+      <stop offset="100%" stop-color="#A3906C"/>
+    </linearGradient>
+    <filter id="ds" x="-15%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="14" dy="22" stdDeviation="18" flood-color="#1E332B" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="312" cy="705" rx="205" ry="22" fill="#1E332B" opacity="0.1"/>
+  <g filter="url(#ds)" transform="translate(118, 92)">
+    <rect x="336" y="10" width="22" height="590" rx="2" fill="#F2ECE0"/>
+    <line x1="342" y1="12" x2="342" y2="598" stroke="#D5C8AE" stroke-width="1"/>
+    <line x1="348" y1="12" x2="348" y2="598" stroke="#D5C8AE" stroke-width="1"/>
+    <rect x="0" y="0" width="32" height="610" rx="4" fill="url(#spine)"/>
+    <rect x="28" y="0" width="318" height="610" rx="4" fill="url(#cover)"/>
+    <rect x="64" y="42" width="246" height="526" fill="none" stroke="#1E332B" stroke-width="1.5" opacity="0.72"/>
+    <rect x="74" y="52" width="226" height="506" fill="none" stroke="#B77A45" stroke-width="0.9" opacity="0.65"/>
+    <g transform="translate(187, 386)" fill="none" stroke="#1E332B" stroke-width="1.8" opacity="0.82">
+      <path d="M-54 34 L-54 -14 A54 44 0 0 1 54 -14 L54 34" stroke-width="1.4"/>
+      <path d="M-36 16 Q-18 2 0 12 Q18 2 36 16 L36 -18 Q18 -28 0 -18 Q-18 -28 -36 -18 Z"/>
+      <line x1="0" y1="-18" x2="0" y2="12"/>
+      <line x1="-60" y1="34" x2="60" y2="34" stroke-width="1.8"/>
+    </g>
+    <text x="187" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="4" fill="#6E4F33">JOHN DEWEY</text>
+    <line x1="142" y1="144" x2="232" y2="144" stroke="#6E4F33" stroke-width="1" opacity="0.7"/>
+    <text x="187" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="1.5" font-weight="600" fill="#1E332B">DEMOCRACY</text>
+    <text x="187" y="238" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#6E4F33">and</text>
+    <text x="187" y="274" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="2" font-weight="600" fill="#1E332B">EDUCATION</text>
+    <text x="187" y="514" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3.5" fill="#6E4F33">1916 CLASSIC EDITION</text>
+  </g>
+</svg>

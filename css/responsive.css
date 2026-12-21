@@ -1,0 +1,139 @@
+/* ==========================================================================
+   BookVerse — Responsive Media Queries
+   Desktop (1200px+) | Laptop (1024px) | Tablet (768px) | Mobile (<= 640px)
+   ========================================================================== */
+
+/* ---------- Laptop / Medium Screens ---------- */
+@media (max-width: 1120px) {
+  .categories-grid,
+  .why-grid,
+  .authors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-caption-card {
+    left: 1rem;
+    bottom: 1rem;
+  }
+}
+
+/* ---------- Tablet Screens ---------- */
+@media (max-width: 960px) {
+  .nav-desktop,
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .section-header--split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    max-width: 480px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .books-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem 1rem;
+  }
+
+  .stat-item:nth-child(3)::before {
+    display: none;
+  }
+}
+
+/* ---------- Mobile Screens ---------- */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 70px;
+  }
+
+  .hero {
+    padding-top: 2.25rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-caption-card {
+    position: static;
+    max-width: 100%;
+    margin-top: 0.9rem;
+  }
+
+  .books-grid,
+  .categories-grid,
+  .why-grid,
+  .authors-grid,
+  .about-pillars,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-item + .stat-item::before {
+    display: none;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .modal-dialog--book,
+  .modal-dialog--info {
+    padding: 1.45rem;
+  }
+
+  .modal-book-layout {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+
+  .modal-book-cover-wrap {
+    max-width: 240px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .back-to-top {
+    right: 1rem;
+    bottom: 1rem;
+    width: 42px;
+    height: 42px;
+  }
+}

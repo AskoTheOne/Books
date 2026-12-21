@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Notes on the Analytical Engine by Ada Lovelace hardcover book cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2E9"/>
+      <stop offset="100%" stop-color="#EAE3D3"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#223B32"/>
+      <stop offset="50%" stop-color="#1B3028"/>
+      <stop offset="100%" stop-color="#14241E"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E1A16"/>
+      <stop offset="55%" stop-color="#213930"/>
+      <stop offset="100%" stop-color="#12211C"/>
+    </linearGradient>
+    <filter id="ds" x="-15%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="14" dy="22" stdDeviation="18" flood-color="#1E332B" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="312" cy="705" rx="205" ry="22" fill="#1E332B" opacity="0.1"/>
+  <g filter="url(#ds)" transform="translate(118, 92)">
+    <rect x="336" y="10" width="22" height="590" rx="2" fill="#F2ECE0"/>
+    <line x1="342" y1="12" x2="342" y2="598" stroke="#D5C8AE" stroke-width="1"/>
+    <line x1="348" y1="12" x2="348" y2="598" stroke="#D5C8AE" stroke-width="1"/>
+    <rect x="0" y="0" width="32" height="610" rx="4" fill="url(#spine)"/>
+    <rect x="28" y="0" width="318" height="610" rx="4" fill="url(#cover)"/>
+    <line x1="40" y1="0" x2="40" y2="610" stroke="#0B1612" stroke-width="1.5" opacity="0.5"/>
+    <rect x="64" y="42" width="246" height="526" fill="none" stroke="#D9C8A5" stroke-width="1.5" opacity="0.72"/>
+    <rect x="74" y="52" width="226" height="506" fill="none" stroke="#B77A45" stroke-width="0.9" opacity="0.6"/>
+    <g transform="translate(187, 382)" fill="none" stroke="#D9C8A5" stroke-width="1.5" opacity="0.86">
+      <circle cx="0" cy="0" r="56" stroke-dasharray="6 5"/>
+      <circle cx="0" cy="0" r="38"/>
+      <circle cx="0" cy="0" r="16" stroke="#B77A45" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="4" fill="#D9C8A5"/>
+      <line x1="0" y1="-56" x2="0" y2="-38"/>
+      <line x1="0" y1="38" x2="0" y2="56"/>
+      <line x1="-56" y1="0" x2="-38" y2="0"/>
+      <line x1="38" y1="0" x2="56" y2="0"/>
+      <line x1="-39" y1="-39" x2="-27" y2="-27"/>
+      <line x1="27" y1="27" x2="39" y2="39"/>
+      <line x1="39" y1="-39" x2="27" y2="-27"/>
+      <line x1="-27" y1="27" x2="-39" y2="39"/>
+    </g>
+    <text x="187" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="4" fill="#D9C8A5">ADA LOVELACE</text>
+    <line x1="142" y1="144" x2="232" y2="144" stroke="#B77A45" stroke-width="1.2"/>
+    <text x="187" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="2" font-weight="600" fill="#F8F6F0">NOTES ON THE</text>
+    <text x="187" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="1.5" font-weight="600" fill="#F8F6F0">ANALYTICAL</text>
+    <text x="187" y="272" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="2" font-weight="600" fill="#D9C8A5">ENGINE</text>
+    <text x="187" y="514" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3.5" fill="#D9C8A5">1843 ARCHIVE EDITION</text>
+  </g>
+</svg>

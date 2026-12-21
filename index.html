@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookVerse — Discover Your Next Great Read</title>
+    <meta
+      name="description"
+      content="BookVerse is a modern editorial book library landing page where students, researchers, and readers discover classic books, explore categories, and celebrate reading culture."
+    />
+    <meta property="og:title" content="BookVerse — Discover Your Next Great Read" />
+    <meta
+      property="og:description"
+      content="Step into a world of knowledge, imagination, and inspiration. Explore curated books, categories, and celebrated authors at BookVerse."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#1E332B" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+    <!-- Vanilla JS Modules -->
+    <script type="module" src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ==================== SECTION 1: NAVIGATION ==================== -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="BookVerse Home">
+          <img
+            src="./assets/icons/favicon.svg"
+            alt=""
+            class="brand-mark"
+            width="36"
+            height="36"
+            aria-hidden="true"
+          />
+          <span class="brand-name">BookVerse</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link is-active">Home</a></li>
+            <li><a href="#books" class="nav-link">Explore Books</a></li>
+            <li><a href="#categories" class="nav-link">Categories</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#books" class="btn btn--primary btn--sm header-cta">Explore Library</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <i data-lucide="menu" class="icon-open" aria-hidden="true"></i>
+            <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#books" class="mobile-nav-link">Explore Books</a></li>
+            <li><a href="#categories" class="mobile-nav-link">Categories</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#authors" class="mobile-nav-link">Authors</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          </ul>
+          <a href="#books" class="btn btn--primary mobile-drawer-cta">Explore Library</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== SECTION 2: HERO ==================== -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Curated Digital Library
+            </p>
+            <h1 class="hero-title">Discover Your Next <em>Great Read.</em></h1>
+            <p class="hero-description">
+              Step into a world of knowledge, imagination, and inspiration. Explore thousands of
+              stories and find the book that speaks to you.
+            </p>
+            <div class="hero-actions">
+              <a href="#books" class="btn btn--primary">
+                Explore Books
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#about" class="btn btn--outline">Discover Our Library</a>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <i data-lucide="book-open" aria-hidden="true"></i>
+                Classic &amp; Timeless Works
+              </span>
+              <span class="hero-meta-divider" aria-hidden="true"></span>
+              <span class="hero-meta-item">
+                <i data-lucide="sparkles" aria-hidden="true"></i>
+                Editorial Reading Experience
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-frame">
+              <img
+                src="./assets/images/hero-books.jpg"
+                alt="Curated stack of linen cloth-bound hardcover books in forest green, warm beige, and amber leather on a sunlit stone table"
+                class="hero-image"
+                loading="eager"
+                decoding="async"
+                width="800"
+                height="1000"
+              />
+            </div>
+            <div class="hero-caption-card">
+              <span class="caption-label">Editorial Selection</span>
+              <p class="caption-title">Timeless Editions for Curious Minds</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 3: LIBRARY STATISTICS ==================== -->
+      <section class="stats-section" aria-label="Library statistics">
+        <div class="container">
+          <div class="stats-grid reveal">
+            <div class="stat-item">
+              <span class="stat-value">12,500+</span>
+              <span class="stat-label">Books Available</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">8</span>
+              <span class="stat-label">Categories</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">1,400+</span>
+              <span class="stat-label">Authors</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">38,000+</span>
+              <span class="stat-label">Happy Readers</span>
+            </div>
+          </div>
+          <p class="stats-disclaimer">
+            Illustrative placeholder figures for BookVerse v1.0 preview until live catalog metrics
+            are connected.
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 4: FEATURED BOOKS ==================== -->
+      <section class="section" id="books">
+        <div class="container">
+          <div class="section-header section-header--split reveal">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow-line" aria-hidden="true"></span>
+                Featured Collection
+              </p>
+              <h2 class="section-title">Books Worth Discovering.</h2>
+            </div>
+            <p class="section-subtitle">
+              A handpicked selection of influential, verified classic works spanning fiction,
+              science, strategy, economics, biography, and philosophy.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" id="filter-bar" aria-live="polite">
+            <div class="filter-chips" id="filter-chips" role="group" aria-label="Filter featured books by category">
+              <!-- Populated by js/books.js -->
+            </div>
+            <p class="filter-status" id="filter-status">Showing all 12 featured books</p>
+          </div>
+
+          <div class="books-grid" id="books-grid">
+            <!-- Populated dynamically by js/books.js -->
+          </div>
+
+          <div class="empty-filter-state" id="empty-filter-state" hidden>
+            <i data-lucide="book-dashed" aria-hidden="true"></i>
+            <h3 id="empty-filter-title">No featured titles in this category yet.</h3>
+            <p>
+              We are expanding our curated showcase. Return to all featured editions to continue
+              browsing.
+            </p>
+            <button type="button" class="btn btn--primary btn--sm" id="reset-filter-btn">
+              Show All Books
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 5: BOOK CATEGORIES ==================== -->
+      <section class="section section--tinted" id="categories">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Browse by Subject
+            </p>
+            <h2 class="section-title">Explore Our Collection.</h2>
+            <p class="section-subtitle">
+              Select a category below to filter our featured showcase. Category counts represent
+              illustrative placeholder figures.
+            </p>
+          </div>
+
+          <div class="categories-grid" id="categories-grid">
+            <!-- Populated dynamically by js/books.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 6: ABOUT BOOKVERSE ==================== -->
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <div class="about-visual reveal">
+            <div class="about-frame">
+              <img
+                src="./assets/images/about-library.jpg"
+                alt="Sunlit luxury architectural library interior with tall forest-green bookshelves, warm brass lamps, and wooden reading tables"
+                class="about-image"
+                loading="lazy"
+                decoding="async"
+                width="1000"
+                height="750"
+              />
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              About BookVerse
+            </p>
+            <h2 class="section-title">More Than Books. A World of Possibilities.</h2>
+            <p class="about-lead">
+              At BookVerse, we believe every book opens a new door. Our mission is to make
+              knowledge accessible, inspire curiosity, and create a community of passionate
+              readers.
+            </p>
+
+            <div class="about-pillars">
+              <div class="about-pillar">
+                <h3>Our Mission</h3>
+                <p>
+                  To curate timeless literature and scholarly works inside a serene digital space
+                  designed for deep, distraction-free discovery.
+                </p>
+              </div>
+              <div class="about-pillar">
+                <h3>Our Vision</h3>
+                <p>
+                  A thriving reading culture where students, educators, and lifelong learners feel
+                  at home among ideas that endure.
+                </p>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn--primary" id="about-learn-more-btn">
+              Learn More
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 7: WHY CHOOSE US ==================== -->
+      <section class="section section--forest" id="why-us">
+        <div class="container">
+          <div class="section-header section-header--center section-header--light reveal">
+            <p class="eyebrow eyebrow--light">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              The BookVerse Standard
+            </p>
+            <h2 class="section-title">Why Choose BookVerse?</h2>
+            <p class="section-subtitle">
+              Thoughtfully shaped for readers who value clarity, calm editorial presentation, and
+              meaningful discovery.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-card reveal">
+              <div class="why-icon">
+                <i data-lucide="library" aria-hidden="true"></i>
+              </div>
+              <span class="why-num">01</span>
+              <h3>A Diverse Collection</h3>
+              <p>
+                Explore essential literature alongside foundational works in science, history,
+                economics, biography, and philosophy.
+              </p>
+            </article>
+
+            <article class="why-card reveal">
+              <div class="why-icon">
+                <i data-lucide="compass" aria-hidden="true"></i>
+              </div>
+              <span class="why-num">02</span>
+              <h3>Easy Book Discovery</h3>
+              <p>
+                Clean category navigation, structured previews, and calm typography help you move
+                effortlessly toward your next read.
+              </p>
+            </article>
+
+            <article class="why-card reveal">
+              <div class="why-icon">
+                <i data-lucide="users" aria-hidden="true"></i>
+              </div>
+              <span class="why-num">03</span>
+              <h3>A Community of Readers</h3>
+              <p>
+                Built for students, teachers, researchers, and book lovers connected by a shared
+                appreciation for thoughtful reading.
+              </p>
+            </article>
+
+            <article class="why-card reveal">
+              <div class="why-icon">
+                <i data-lucide="globe" aria-hidden="true"></i>
+              </div>
+              <span class="why-num">04</span>
+              <h3>Knowledge for Everyone</h3>
+              <p>
+                Accessible, responsive, and welcoming across desktop, tablet, and mobile—wherever
+                your reading journey takes you.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 8: POPULAR AUTHORS ==================== -->
+      <section class="section" id="authors">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Literary Voices
+            </p>
+            <h2 class="section-title">Meet the Minds Behind the Stories.</h2>
+            <p class="section-subtitle">
+              Discover four celebrated historical authors whose works continue to shape literature,
+              science, civic life, and reflection.
+            </p>
+          </div>
+
+          <div class="authors-grid" id="authors-grid">
+            <!-- Populated dynamically by js/books.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 9: TESTIMONIALS ==================== -->
+      <section class="section section--tinted" id="testimonials">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Reader Voices
+            </p>
+            <h2 class="section-title">What Our Readers Say.</h2>
+            <p class="section-subtitle">
+              The entries below are clearly labeled sample testimonials used to preview the layout
+              until verified reader feedback is published.
+            </p>
+          </div>
+
+          <div class="testimonials-grid" id="testimonials-grid">
+            <!-- Populated dynamically by js/books.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 10: NEWSLETTER ==================== -->
+      <section class="section newsletter-section" id="newsletter">
+        <div class="container">
+          <div class="newsletter-card reveal">
+            <p class="eyebrow eyebrow--light">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Reading Dispatch
+            </p>
+            <h2 class="newsletter-title">Stay Inspired. Keep Reading.</h2>
+            <p class="newsletter-description">
+              Get the latest book recommendations, reading inspiration, and library updates
+              delivered to your inbox.
+            </p>
+
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                class="newsletter-input"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              />
+              <button type="submit" class="btn btn--secondary">
+                Subscribe
+                <i data-lucide="send" aria-hidden="true"></i>
+              </button>
+            </form>
+
+            <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+            <p class="newsletter-note">
+              Frontend validation preview only — no backend service is connected in v1.0, so email
+              addresses are not stored or transmitted.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== SECTION 11: FOOTER ==================== -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="#home" class="brand brand--light" aria-label="BookVerse Home">
+              <img
+                src="./assets/icons/favicon.svg"
+                alt=""
+                class="brand-mark"
+                width="34"
+                height="34"
+                aria-hidden="true"
+              />
+              <span class="brand-name">BookVerse</span>
+            </a>
+            <p class="footer-description">
+              A modern editorial digital library celebrating timeless literature, scholarly
+              curiosity, and a lifelong community of readers.
+            </p>
+            <div class="social-links" aria-label="Social media placeholders">
+              <a href="#newsletter" class="social-link" aria-label="BookVerse Journal updates">
+                <i data-lucide="book-marked" aria-hidden="true"></i>
+              </a>
+              <a href="#newsletter" class="social-link" aria-label="BookVerse Newsletter">
+                <i data-lucide="mail" aria-hidden="true"></i>
+              </a>
+              <a href="#about" class="social-link" aria-label="About BookVerse">
+                <i data-lucide="globe" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Quick Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#books">Explore Books</a></li>
+              <li><a href="#categories">Categories</a></li>
+              <li><a href="#about">About BookVerse</a></li>
+              <li><a href="#authors">Popular Authors</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Book Categories</h3>
+            <ul class="footer-links" id="footer-categories">
+              <!-- Populated dynamically by js/books.js -->
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Contact (Placeholder)</h3>
+            <ul class="footer-contact">
+              <li>
+                <i data-lucide="mail" aria-hidden="true"></i>
+                <span>hello@bookverse-library.example</span>
+              </li>
+              <li>
+                <i data-lucide="phone" aria-hidden="true"></i>
+                <span>+00 (000) 000-0000</span>
+              </li>
+              <li>
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <span>42 Reading Room Lane, Sample District</span>
+              </li>
+              <li>
+                <i data-lucide="clock" aria-hidden="true"></i>
+                <span>Mon–Sat: 09:00 – 19:00</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">&copy; <span id="current-year">2026</span> BookVerse. All rights reserved.</p>
+          <div class="footer-legal">
+            <button type="button" class="footer-legal-btn" data-info-modal="privacy">
+              Privacy Policy
+            </button>
+            <span aria-hidden="true">&middot;</span>
+            <button type="button" class="footer-legal-btn" data-info-modal="terms">
+              Terms and Conditions
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      type="button"
+      class="back-to-top"
+      id="back-to-top"
+      aria-label="Back to top"
+      hidden
+    >
+      <i data-lucide="arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Book Details Modal -->
+    <div
+      class="modal-overlay"
+      id="book-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-book-title"
+      hidden
+    >
+      <div class="modal-dialog modal-dialog--book">
+        <button type="button" class="modal-close" data-close-modal="book-modal" aria-label="Close book details">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <div class="modal-book-layout">
+          <div class="modal-book-cover-wrap">
+            <img id="modal-book-cover" src="./assets/images/book-pride.jpg" alt="" class="modal-book-cover" />
+          </div>
+          <div class="modal-book-body">
+            <span class="badge" id="modal-book-category">Category</span>
+            <h3 class="modal-title" id="modal-book-title">Book Title</h3>
+            <p class="modal-author" id="modal-book-author">Author Name</p>
+            <p class="modal-year" id="modal-book-year">First published</p>
+            <p class="modal-description" id="modal-book-description">Description</p>
+            <div class="modal-highlights">
+              <span class="modal-highlights-label">Edition Note</span>
+              <p id="modal-book-note">Public domain classic entry curated for BookVerse v1.0.</p>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" data-close-modal="book-modal">
+              Close Preview
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Informational Modal (About Learn More / Privacy / Terms) -->
+    <div
+      class="modal-overlay"
+      id="info-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="info-modal-title"
+      hidden
+    >
+      <div class="modal-dialog modal-dialog--info">
+        <button type="button" class="modal-close" data-close-modal="info-modal" aria-label="Close dialog">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="info-modal-eyebrow">BookVerse</span>
+        </p>
+        <h3 class="modal-title" id="info-modal-title">Information</h3>
+        <div class="info-modal-body" id="info-modal-body"></div>
+        <button type="button" class="btn btn--primary btn--sm" data-close-modal="info-modal">
+          Understood
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
